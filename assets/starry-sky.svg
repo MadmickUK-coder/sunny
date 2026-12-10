@@ -1,0 +1,9 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1200 700" role="img" aria-labelledby="title desc">
+  <title id="title">Sunny's magic star sky</title><desc id="desc">One very large golden star and many smaller twinkling stars in a deep blue night sky.</desc>
+  <defs><radialGradient id="sky"><stop stop-color="#314e9c"/><stop offset=".62" stop-color="#172a68"/><stop offset="1" stop-color="#091438"/></radialGradient><filter id="glow"><feGaussianBlur stdDeviation="8" result="blur"/><feMerge><feMergeNode in="blur"/><feMergeNode in="SourceGraphic"/></feMerge></filter></defs>
+  <rect width="1200" height="700" rx="35" fill="url(#sky)"/>
+  <g fill="#fff8b0" filter="url(#glow)"><circle cx="120" cy="110" r="6"/><circle cx="255" cy="210" r="9"/><circle cx="410" cy="98" r="6"/><circle cx="584" cy="188" r="9"/><circle cx="760" cy="100" r="7"/><circle cx="1040" cy="180" r="10"/><circle cx="1100" cy="75" r="6"/><circle cx="95" cy="410" r="8"/><circle cx="270" cy="515" r="5"/><circle cx="470" cy="450" r="8"/><circle cx="770" cy="510" r="9"/><circle cx="958" cy="440" r="6"/><circle cx="1120" cy="540" r="8"/></g>
+  <g fill="#fff" opacity=".9"><path d="M180 300l9 20 21 9-21 9-9 21-9-21-21-9 21-9z"/><path d="M900 295l7 16 17 7-17 7-7 17-7-17-17-7 17-7z"/><path d="M1040 400l7 16 17 7-17 7-7 17-7-17-17-7 17-7z"/><path d="M340 435l6 14 14 6-14 6-6 14-6-14-14-6 14-6z"/></g>
+  <g transform="translate(600 315)" filter="url(#glow)"><path d="M0-170 42-43 170 0 42 43 0 170-42 43-170 0-42-43z" fill="#ffe166"/><path d="M0-112 28-28 112 0 28 28 0 112-28 28-112 0-28-28z" fill="#fff9bd"/><circle cx="-45" cy="-4" r="8" fill="#273251"/><circle cx="45" cy="-4" r="8" fill="#273251"/><path d="M-40 48q40 32 80 0" fill="none" stroke="#273251" stroke-width="9" stroke-linecap="round"/></g>
+  <path d="M0 625q190-85 360 0t355-10t485 15v70H0z" fill="#101e50"/><path d="M0 652q150-60 330 0t360-5t510 5v48H0z" fill="#0a1233"/>
+</svg>
