@@ -136,6 +136,7 @@
 
 <button id="installSunny" style="display:none;position:fixed;left:50%;bottom:18px;transform:translateX(-50%);z-index:9999;font:700 20px system-ui,sans-serif;padding:16px 26px;border:0;border-radius:999px;background:#6a53d8;color:#fff;box-shadow:0 6px 18px rgba(0,0,0,.25)">📲 Put Sunny on home screen</button>
 <script>
+if('serviceWorker' in navigator){var hadSW=!!navigator.serviceWorker.controller;navigator.serviceWorker.addEventListener('controllerchange',function(){if(hadSW&&!sessionStorage.sunnyReloaded){sessionStorage.sunnyReloaded=1;location.reload();}});}
 (function(){
   var b=document.getElementById('installSunny'),ev=null;
   var installed=matchMedia('(display-mode: standalone)').matches||navigator.standalone;
